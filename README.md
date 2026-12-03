@@ -1,3 +1,5 @@
+<img width="1920" height="960" alt="Ai-buddy" src="https://github.com/user-attachments/assets/b305e836-7fad-47d0-9a20-41b47a4262a2" />
+
 # AI-buddy — ИИ-наставник для стажёров
 
 Прототип для кейса Авито на Hack&Change 2026. AI-buddy помогает стажёру освоиться в команде: отвечает на вопросы
